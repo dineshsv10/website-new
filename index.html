@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Gallery</title>
+    <link href="https://fonts.googleapis.com/css?family=Great+Vibes|Poppins&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffb6c1 0%, #fff 100%);
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 2rem 1rem 1rem 1rem;
+            color: #d7263d;
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+        }
+        .quotes {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .quote {
+            font-size: 1.2rem;
+            color: #a41313;
+            margin: 0.5rem 0;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .gallery img {
+            width: 180px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(220, 20, 60, 0.2);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(220, 20, 60, 0.3);
+        }
+        .center-btn {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+        .love-btn {
+            background: #d7263d;
+            color: #fff;
+            font-size: 1.3rem;
+            border: none;
+            border-radius: 24px;
+            padding: 1rem 2.5rem;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(220, 20, 60, 0.2);
+            font-family: 'Great Vibes', cursive;
+            transition: background 0.2s;
+        }
+        .love-btn:hover {
+            background: #a41313;
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(255, 182, 193, 0.7);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            background: #fff;
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: 0 8px 32px rgba(220, 20, 60, 0.3);
+            text-align: center;
+            position: relative;
+            max-width: 350px;
+        }
+        .modal-content img {
+            width: 180px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 16px;
+            margin-bottom: 1rem;
+        }
+        .close {
+            position: absolute;
+            top: 12px;
+            right: 18px;
+            font-size: 1.5rem;
+            color: #d7263d;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            color: #a41313;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         காதலர் தின வாழ்த்துகள்<br>
+        <span style="font-size:1.2rem;">உனக்காக, என் இதயத்தின் கவிதை</span>
+    <header>
+        Happy Valentine's Day<br>
+       
+    
+    </header>
+        <div class="quote">“உன் நினைவுகள் என் உயிரின் இசை.”</div>
+        <div class="quote">“உன் காதல் என் வாழ்வின் அர்த்தம்.”</div>
+    </div>
+    <div class="gallery">
+        <img src="1.jpg" alt="Valentine Photo">
+        <img src="IMG_20241124_184044.jpg" alt="Gallery Photo">
+        <img src="IMG_20241124_184051.jpg" alt="Gallery Photo">
+        <img src="IMG_20241124_184056.jpg" alt="Gallery Photo">
+        <img src="IMG_20241124_184113.jpg" alt="Gallery Photo">
+        <img src="IMG_20250323_112511.jpg" alt="Gallery Photo">
+        <img src="IMG_20250323_112630.jpg" alt="Gallery Photo">
+    </div>
+    <div class="center-btn">
+        <button class="love-btn" onclick="openModal()">உனக்காக ஒரு சிறப்பு பரிசு</button>
+    </div>
+    <div class="modal" id="loveModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img src="1.jpg" alt="Special Valentine">
+            <div style="font-family:'Great Vibes',cursive;font-size:1.2rem;color:#d7263d;margin-bottom:0.5rem;">உன் புன்னகையில் என் வாழ்கை முழுமை பெறுகிறது.<br>என்றும் உனக்காக, தினேஷ்</div>
+            <div style="color:#a41313;font-size:1rem;">புர் காதலர் தின வாழ்த்துகள்!</div>
+        </div>
+    </div>
+    <footer>
+        இதயம் கனிந்த அன்புடன், தினேஷ் ❤️<br>
+        (Presented with love by Dinesh)
+    </footer>
+    <script>
+        function openModal() {
+            document.getElementById('loveModal').style.display = 'flex';
+        }
+        function closeModal() {
+            document.getElementById('loveModal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
